@@ -142,13 +142,39 @@ footer{margin-top:85px}
 .callout{border-color:rgba(255,255,255,.12);background:radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.055),transparent 68%)}
 footer strong{color:#eee}
 @media(max-width:700px){.photo-placeholder{width:104px;height:104px}}
+
+/* Final monochrome pass: remove every purple tint and use clean white accents. */
+:root{color-scheme:dark;--bg:#050505;--panel:#101010;--panel2:#171717;--line:rgba(255,255,255,.14);--muted:#aaa;--text:#f7f7f7;--purple:#fff;--violet:#fff}
+.ambient{background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.075),transparent 48%),radial-gradient(ellipse at 0% 55%,rgba(255,255,255,.025),transparent 35%)!important}
+.hero:before,.hero-scene:after{background:radial-gradient(ellipse,rgba(255,255,255,.075),transparent 68%)!important}
+.hero-scene:before{background:repeating-radial-gradient(ellipse at 50% 100%,transparent 0 9px,rgba(255,255,255,.10) 10px,transparent 11px 17px)!important;filter:drop-shadow(0 -12px 32px rgba(255,255,255,.07))!important}
+.hero h1 span,.byline,.eyebrow,.micro,.tile-no,.lesson small,.text-link,.price-line,.callout span{color:#eee!important}
+.emblem{display:none!important}
+.hero-portrait{display:block;width:clamp(118px,17vw,166px);height:clamp(118px,17vw,166px);object-fit:cover;object-position:center 36%;border-radius:50%;margin:0 auto 29px;border:1px solid rgba(255,255,255,.65);box-shadow:0 0 0 8px rgba(255,255,255,.045),0 0 52px rgba(255,255,255,.12);filter:grayscale(100%)}
+.spectrum i,.spectrum i:nth-child(2),.spectrum i:nth-child(3),.spectrum i:nth-child(4){background:#fff!important;box-shadow:0 0 12px rgba(255,255,255,.28)!important}
+.button,.button.primary{color:#fff!important;background:linear-gradient(120deg,#292929,#101010)!important;border-color:rgba(255,255,255,.48)!important;box-shadow:0 8px 30px rgba(255,255,255,.045)!important}
+.button:hover{border-color:#fff!important}
+.feature-card,.ebook-card{border-color:rgba(255,255,255,.2)!important;background:linear-gradient(110deg,rgba(7,7,7,.98),rgba(13,13,13,.86) 57%,rgba(24,24,24,.5)),radial-gradient(ellipse at 78% 40%,rgba(255,255,255,.12),transparent 46%),#0a0a0a!important}
+.orbital{border-color:rgba(255,255,255,.2)!important;box-shadow:0 0 65px rgba(255,255,255,.07),inset 0 0 55px rgba(255,255,255,.04)!important}
+.document,.document.mid{background:linear-gradient(145deg,#303030,#0d0d0d)!important;border-color:rgba(255,255,255,.38)!important}
+.document.front{border-color:rgba(255,255,255,.55)!important}
+.doc-top,.doc-foot{color:#ddd!important}
+.bars i{background:linear-gradient(0deg,#555,#eee)!important}
+.tile,.lesson{background:linear-gradient(145deg,rgba(25,25,25,.94),rgba(9,9,9,.99))!important;border-color:rgba(255,255,255,.10)!important}
+.tile:after{border-color:rgba(255,255,255,.12)!important;box-shadow:0 0 0 22px rgba(255,255,255,.018),0 0 0 48px rgba(255,255,255,.012)!important}
+.tile:hover,.lesson:hover{border-color:rgba(255,255,255,.45)!important;box-shadow:0 22px 55px rgba(0,0,0,.28),0 0 30px rgba(255,255,255,.035)!important}
+.lesson-icon{background:linear-gradient(145deg,#383838,#171717)!important;border-color:rgba(255,255,255,.22)!important;color:#eee!important}
+.callout{border-color:rgba(255,255,255,.12)!important;background:radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.055),transparent 68%)!important}
+footer strong{color:#fff!important}
+.photo-placeholder{display:none!important}
+@media(max-width:700px){.hero-portrait{width:118px;height:118px}}
 </style>
 </head>
 <body>
 <div class="ambient"></div><div class="grain"></div>
 <main id="home">
 <section class="hero"><div class="hero-scene" aria-hidden="true"></div><div class="wrap">
-<div class="photo-placeholder" aria-label="Your portrait will appear here"><span>YOUR PHOTO</span></div>
+<img class="hero-portrait" src="assets/uc-portrait.webp" alt="UC portrait">
 <div class="byline">MONEY · WEALTH · DISCIPLINE</div>
 <h1>Financial clarity.<span>Built with intention.</span></h1>
 <p class="hero-copy">Practical financial education for people who want to understand their money, make better decisions and build with purpose.</p>
