@@ -65,6 +65,53 @@ footer{border-top:1px solid rgba(255,255,255,.055);margin-top:70px}
 }
 @media(max-width:420px){.navlinks{gap:9px}.navlinks a{font-size:7px}.brand{font-size:10px}.hero{min-height:590px}.grid,.social-grid{grid-template-columns:1fr}.tile{min-height:150px}}
 
+
+/* --- UC / sculpted editorial interface refresh --- */
+:root{--bg:#030305;--panel:#0d0d12;--panel2:#14121a;--line:rgba(184,151,255,.16);--purple:#b394ff;--violet:#7851ce}
+body{background:#030305}
+.ambient{background:radial-gradient(ellipse at 50% 0%,rgba(119,79,190,.2),transparent 47%),radial-gradient(ellipse at 0% 55%,rgba(105,73,160,.07),transparent 35%),radial-gradient(ellipse at 100% 80%,rgba(112,78,180,.08),transparent 35%)}
+.hero{min-height:710px;padding:110px 0 64px;align-items:flex-start}
+.hero-scene{inset:0;overflow:hidden;mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%)}
+.hero-scene:before{left:-30%;right:-30%;bottom:0;height:440px;border-radius:50% 50% 0 0/58% 58% 0 0;background:repeating-radial-gradient(ellipse at 50% 100%,transparent 0 9px,rgba(190,166,237,.17) 10px,transparent 11px 17px);transform:perspective(460px) rotateX(60deg) scale(1.35);filter:drop-shadow(0 -12px 32px rgba(139,101,205,.2))}
+.hero-scene:after{content:"";position:absolute;inset:0;left:0;top:0;transform:none;width:100%;height:100%;background:radial-gradient(ellipse at 50% 44%,rgba(132,91,199,.19),transparent 32%),radial-gradient(ellipse at 8% 44%,transparent 38%,rgba(2,2,4,.78) 73%),radial-gradient(ellipse at 92% 44%,transparent 38%,rgba(2,2,4,.78) 73%);pointer-events:none}
+.hero .wrap{z-index:2}
+.emblem{width:66px;height:66px;border-radius:18px;margin-bottom:29px;box-shadow:0 0 0 8px rgba(171,139,239,.06),0 0 75px rgba(135,92,203,.38);background:linear-gradient(145deg,#282039,#08070c)}
+.emblem span{font-size:21px}
+.hero h1{font-size:clamp(42px,7.3vw,78px);max-width:900px;line-height:1.02;letter-spacing:-.07em}
+.hero-copy{font-size:15px;max-width:590px;color:#c2bdca}
+.social-proof{margin-top:46px;color:#aaa3b2;letter-spacing:.17em}
+.social-proof:before,.social-proof:after{width:56px;background:linear-gradient(90deg,transparent,rgba(192,164,255,.45))}
+.actions .button{min-height:45px}
+.section{padding-top:100px}
+.section-head{margin-bottom:38px}
+.section-head h2{font-size:clamp(30px,4.4vw,43px)}
+.section-head p{line-height:1.8}
+.ebook-card{min-height:490px;background:linear-gradient(105deg,#08070b 0%,rgba(13,10,19,.9) 52%,rgba(20,13,31,.6) 100%),radial-gradient(ellipse at 78% 42%,rgba(135,95,205,.34),transparent 45%)}
+.ebook-card:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 38px,rgba(211,193,255,.018) 39px,transparent 40px 78px);pointer-events:none}
+.feature-copy{max-width:550px}
+.feature h2{font-size:clamp(40px,5.5vw,62px)}
+.artwork{filter:drop-shadow(0 25px 65px rgba(0,0,0,.65))}
+.document.front{border-color:rgba(207,183,255,.58);box-shadow:0 25px 80px rgba(0,0,0,.75),0 0 55px rgba(133,92,196,.15)}
+.tile,.lesson{background:linear-gradient(145deg,rgba(25,24,30,.9),rgba(9,9,13,.98));border-color:rgba(255,255,255,.075);box-shadow:inset 0 1px rgba(255,255,255,.035),0 18px 45px rgba(0,0,0,.16)}
+.tile{min-height:220px}
+.tile:after{width:210px;height:210px;right:-100px;top:-105px;border-color:rgba(185,154,246,.17);box-shadow:0 0 0 22px rgba(180,147,255,.025),0 0 0 48px rgba(180,147,255,.018)}
+.tile:hover,.lesson:hover{border-color:rgba(185,154,246,.42);box-shadow:0 22px 55px rgba(0,0,0,.28),0 0 35px rgba(117,80,199,.08)}
+.social-tile{min-height:190px}
+#services .tile{min-height:235px}
+.callout{padding:58px 22px;margin-top:90px;border:1px solid rgba(188,157,245,.12);border-radius:22px}
+footer{margin-top:85px}
+@media(max-width:700px){
+ .hero{min-height:650px;padding:88px 0 45px}
+ .hero-scene:before{height:350px;bottom:4px;transform:perspective(380px) rotateX(60deg) scale(1.6)}
+ .hero h1{font-size:clamp(40px,10.5vw,55px)}
+ .section{padding-top:72px}
+ .ebook-card{min-height:560px}
+ .ebook-card .artwork{width:90%;height:55%;top:1%;right:-4%}
+ .ebook-card .feature-copy{padding:26px 22px}
+ .social-proof{font-size:8px;letter-spacing:.1em;margin-top:32px}
+ .callout{margin-top:60px;padding:40px 18px}
+}
+
 </style>
 </head>
 <body>
@@ -101,19 +148,6 @@ footer{border-top:1px solid rgba(255,255,255,.055);margin-top:70px}
 </div></section>
 <section class="section" id="about"><div class="wrap callout"><blockquote>“The goal is not to look wealthy. The goal is to understand your position well enough to change it.”</blockquote><span>UC / MONEY. WEALTH. DISCIPLINE.</span></div></section>
 <footer><div class="wrap"><strong>UC / UNFILTEREDUCHIHA</strong><div class="footnav"><a href="#ebook">The ebook</a><a href="#socials">Socials</a><a href="#services">Services</a><a href="#about">About UC</a></div>© 2026 · FINANCIAL EDUCATION · GENERAL INFORMATION, NOT PERSONAL FINANCIAL ADVICE</div></footer>
-<script>
-(function(){
-const questions=[
-{q:"Which statement best describes an asset?",a:["Something you owe to another person.","A resource you own or control that can provide economic value.","Any purchase made with a credit card.","A monthly bill that must be paid."],correct:1,why:"An asset is a resource you own or control that has economic value. Examples can include cash, investments and property."},
-{q:"What is the main purpose of an emergency fund?",a:["To maximize investment returns.","To pay for routine entertainment.","To cover unexpected expenses without relying on high-cost debt.","To replace every form of insurance."],correct:2,why:"An emergency fund provides accessible cash for unexpected costs, reducing the need to borrow when something goes wrong."},
-{q:"What does diversification aim to do?",a:["Guarantee a profit.","Spread exposure across different investments to reduce concentration risk.","Remove all investment risk.","Make every investment perform equally."],correct:1,why:"Diversification spreads exposure. It can reduce concentration risk, but it cannot eliminate risk or guarantee a profit."}
-];
-let index=0,answered=false;
-const q=document.getElementById('question'),a=document.getElementById('answers'),f=document.getElementById('feedback'),n=document.getElementById('next'),c=document.getElementById('quizCount');
-function render(){const item=questions[index];answered=false;q.textContent=item.q;c.textContent='QUESTION '+String(index+1).padStart(2,'0')+' / '+String(questions.length).padStart(2,'0');f.textContent='Choose the most accurate answer.';n.disabled=true;n.textContent=index===questions.length-1?'Restart knowledge check ↻':'Next question →';a.innerHTML='';item.a.forEach((label,i)=>{const b=document.createElement('button');b.className='answer';b.type='button';b.textContent=label;b.addEventListener('click',()=>choose(i));a.appendChild(b)});}
-function choose(choice){if(answered)return;answered=true;const item=questions[index];[...a.children].forEach((b,i)=>{b.disabled=true;if(i===item.correct)b.classList.add('correct');else if(i===choice)b.classList.add('wrong')});f.textContent=(choice===item.correct?'Correct. ':'Not quite. ')+item.why;n.disabled=false;}
-n.addEventListener('click',()=>{if(n.disabled)return;index=(index+1)%questions.length;render()});render();
-})();
-</script>
+
 </body>
 </html>
